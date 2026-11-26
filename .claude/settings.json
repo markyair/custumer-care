@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Microsoft_365__outlook_send_mail",
+      "mcp__Microsoft_365__outlook_email_search",
+      "mcp__Microsoft_365__outlook_calendar_search",
+      "mcp__Microsoft_365__read_resource",
+      "mcp__Microsoft_365__sharepoint_update_file",
+      "mcp__Claude_Docs__read",
+      "mcp__Claude_Docs__update",
+      "Bash(python3 -I scripts/parse_table.py:*)",
+      "Bash(python3 -I scripts/build_xlsx.py:*)"
+    ]
+  }
+}
